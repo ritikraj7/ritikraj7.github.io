@@ -246,8 +246,7 @@ ul.task-list input[type="checkbox"] {
 .navbar {
   box-shadow: none;
   border-bottom: 1px solid var(--global-divider-color);
-  background-color: var(--global-bg-color);
-  opacity: 0.95;
+  background-color: var(--global-bg-color, #fff);
 }
 
 .navbar .dropdown-menu {
@@ -692,10 +691,66 @@ footer.sticky-bottom {
   }
 }
 
+// Home page
+.page-section,
+.publication-entry {
+  scroll-margin-top: 4.5rem;
+}
+
+.news-date {
+  font-variant-numeric: tabular-nums;
+}
+
+.news-text {
+  text-wrap: pretty;
+}
+
+@media (min-width: 768px) {
+  .news-entry {
+    display: grid;
+    grid-template-columns: 6rem 1fr;
+    align-items: baseline;
+    gap: 0.5rem;
+  }
+
+  .news-type {
+    margin-left: 0;
+  }
+}
+
+html[data-theme="dark"] .post {
+  --global-theme-color: #62c8e6;
+}
+
+@media (max-width: 767px) {
+  .about-header-profile {
+    align-self: center;
+  }
+
+  .about-intro {
+    text-align: left;
+  }
+}
+
 // Publications
+.publications-heading {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: 0.25rem 1rem;
+
+  h2 {
+    margin: 0;
+  }
+
+  small {
+    font-size: 0.875rem;
+  }
+}
 
 .publications {
-  margin-top: 2rem;
+  margin-top: 0.75rem;
 
   h1 {
     color: var(--global-theme-color);
@@ -714,22 +769,117 @@ footer.sticky-bottom {
   }
 
   h2.bibliography {
-    color: var(--global-divider-color);
-    border-top: 1px solid var(--global-divider-color);
-    padding-top: 1rem;
-    margin-top: 2rem;
-    text-align: right;
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    gap: 0.75rem;
+    font-size: 1.2rem;
+    font-weight: 500;
+    margin: 1rem 0 0.75rem;
+
+    &::after {
+      content: "";
+      flex: 1;
+      border-top: 1px solid var(--global-divider-color);
+    }
   }
 
   ol.bibliography {
     list-style: none;
     padding: 0;
-    margin-top: 0;
+    margin: 0;
 
     li {
-      margin-bottom: 1rem;
+      margin-bottom: 1.35rem;
 
-      .preview {
+      .publication-entry {
+        line-height: 1.45;
+      }
+
+      .links,
+      .paper-abstract {
+        font-size: 0.9rem;
+        line-height: 1.75rem;
+      }
+
+      .links {
+        float: left;
+        display: flex;
+        flex-wrap: wrap;
+        align-items: baseline;
+        --link-gap: 0.9rem;
+        column-gap: var(--link-gap);
+        margin-right: var(--link-gap);
+
+        @media (max-width: 420px) {
+          --link-gap: 0.6rem;
+        }
+
+        .periodical {
+          text-decoration: none;
+          font-weight: 500;
+          border-right: 1px solid var(--global-divider-color);
+          padding-right: var(--link-gap);
+          line-height: 1.2;
+
+          em {
+            font-style: normal;
+          }
+        }
+      }
+
+      .paper-abstract {
+        summary {
+          display: flex;
+          align-items: center;
+          gap: 0.4rem;
+          color: var(--global-theme-color);
+          cursor: pointer;
+          width: fit-content;
+
+          &::-webkit-details-marker {
+            display: none;
+          }
+
+          &::after {
+            content: "";
+            width: 0.45rem;
+            height: 0.45rem;
+            border: solid currentColor;
+            border-width: 0 1.5px 1.5px 0;
+            transform: translateY(-0.1rem) rotate(45deg);
+          }
+
+          &:hover {
+            text-decoration: underline;
+          }
+        }
+
+        &[open] summary::after {
+          transform: translateY(0.1rem) rotate(225deg);
+        }
+
+        p {
+          clear: both;
+          line-height: 1.55;
+          margin: 0.35rem 0;
+        }
+      }
+
+      .paper-impact {
+        clear: both;
+        margin-top: 0.25rem;
+        border-left: 2px solid var(--global-theme-color);
+        padding-left: 0.75rem;
+        font-size: 0.94rem;
+
+        p {
+          margin: 0;
+        }
+
+        a strong {
+          color: inherit;
+        }
       }
 
       .abbr {
@@ -757,10 +907,15 @@ footer.sticky-bottom {
       }
 
       .title {
-        font-weight: bolder;
+        text-wrap: pretty;
+        font-size: 1.075rem;
+        font-weight: 600;
+        line-height: 1.35;
+        margin-bottom: 0.2rem;
       }
 
       .author {
+        font-size: 0.94rem;
         a {
           border-bottom: 1px dashed var(--global-theme-color);
 

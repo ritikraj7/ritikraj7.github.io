@@ -1,10 +1,30 @@
 ---
 layout: none
 entries:
+  - date: 2026-12-21
+    type: Paper
+    content: >-
+      A new version of our paper [Towards Understanding and Analyzing Agentic AI Execution: A CPU-Centric Perspective](https://arxiv.org/abs/2511.00739v4) is posted to arXiv.
+  - date: 2026-12-21
+    type: Paper
+    content: >-
+      A new version of our paper [MIND: Metric-Conditioned Inverse Design for Sample-Efficient Architecture Design Space Exploration on Unseen Workloads](https://arxiv.org/abs/2505.03771v4) is posted to arXiv.
+  - date: 2026-12-21
+    type: Paper
+    content: >-
+      A new version of our paper [ORACLE: A Concurrency-Aware Routing and Scheduling Mechanism for Agentic AI](https://arxiv.org/abs/2607.22465v5) is posted to arXiv.
+  - date: 2026-11-18
+    type: Career
+    content: >-
+      I completed my PhD proposal, *Hardware–Software Co-design for Efficient Agentic AI on Heterogeneous CPU–Accelerator Systems*.
+  - date: 2026-10-20
+    type: Poster
+    content: >-
+      Presented a poster on our work [MAKCI](https://research.ibm.com/publications/makci-a-multi-abstraction-ai-kernel-cost-instrumentor-for-performance-modeling-in-ai-compilers) at [PyTorch Conference 2026](https://research.ibm.com/events/pytorch-2026) in San Jose.
   - date: 2026-08-18
     type: Paper
     content: >-
-      A new version of our paper [OneDSE: Metric-Conditioned Inverse Modeling and Active Search for Sample-Efficient DSE](https://arxiv.org/abs/2505.03771) is posted to arXiv.
+      A new version of our paper [OneDSE: Metric-Conditioned Inverse Modeling and Active Search for Sample-Efficient DSE](https://arxiv.org/abs/2505.03771v3) is posted to arXiv.
   - date: 2026-08-17
     type: Poster
     content: >-
@@ -12,7 +32,7 @@ entries:
   - date: 2026-07-27
     type: Paper
     content: >-
-      Our paper [TRACE-ROUTER: Task-Consistent and Adaptive Online Routing for Agentic AI](https://arxiv.org/abs/2607.22465) is posted to arXiv.
+      Our paper [TRACE-ROUTER: Task-Consistent and Adaptive Online Routing for Agentic AI](https://arxiv.org/abs/2607.22465v2) is posted to arXiv.
   - date: 2026-06-28
     type: Tutorial
     content: >-
@@ -24,11 +44,11 @@ entries:
   - date: 2026-05-22
     type: Talk
     content: >-
-      Presented our work [Towards Understanding, Analyzing, and Optimizing Agentic AI Execution: A CPU-Centric Perspective](https://arxiv.org/pdf/2511.00739) virtually to the Nvidia Networking SW Architecture group.
+      Presented our work [Towards Understanding, Analyzing, and Optimizing Agentic AI Execution: A CPU-Centric Perspective](https://arxiv.org/pdf/2511.00739v3) virtually to the Nvidia Networking SW Architecture group.
   - date: 2026-04-16
     type: Paper
     content: >-
-      A new version of our paper [Towards Understanding, Analyzing, and Optimizing Agentic AI Execution: A CPU-Centric Perspective](https://arxiv.org/pdf/2511.00739) is posted to arXiv.
+      A new version of our paper [Towards Understanding, Analyzing, and Optimizing Agentic AI Execution: A CPU-Centric Perspective](https://arxiv.org/pdf/2511.00739v3) is posted to arXiv.
   - date: 2026-03-24
     type: Poster
     content: >-
@@ -48,7 +68,7 @@ entries:
   - date: 2025-11-03
     type: Paper
     content: >-
-      Our paper [A CPU-Centric Perspective on Agentic AI](https://arxiv.org/pdf/2511.00739) is posted to arXiv.
+      Our paper [A CPU-Centric Perspective on Agentic AI](https://arxiv.org/pdf/2511.00739v1) is posted to arXiv.
   - date: 2025-10-01
     type: Poster
     content: >-
@@ -76,7 +96,7 @@ entries:
   - date: 2025-04-29
     type: Paper
     content: >-
-      Our paper [OneDSE: A Unified Microprocessor Metric Prediction and Design Space Exploration Framework](https://arxiv.org/abs/2505.03771) is posted to arXiv.
+      Our paper [OneDSE: A Unified Microprocessor Metric Prediction and Design Space Exploration Framework](https://arxiv.org/abs/2505.03771v1) is posted to arXiv.
   - date: 2025-03-01
     type: Poster
     content: >-
@@ -96,7 +116,7 @@ entries:
   - date: 2024-11-02
     type: Paper
     content: >-
-      Our paper [CogSys: Efficient and Scalable Neurosymbolic Cognition System via Algorithm-Hardware Co-Design](https://ieeexplore.ieee.org/document/11096402) was accepted at HPCA 2025.
+      Our paper [CogSys: Efficient and Scalable Neurosymbolic Cognition System via Algorithm-Hardware Co-Design](https://ieeexplore.ieee.org/document/10946710) was accepted at HPCA 2025.
   - date: 2024-05-15
     type: Career
     content: >-

@@ -32,7 +32,6 @@
             {% break %}
           {% endif %}
 
-          {% assign month_year = item.date | date: '%B, %Y' %}
           {% assign news_type = item.type | default: '' %}
 
           {% assign news_html = nil %}
@@ -54,11 +53,11 @@
           {% endif %}
 
           <p class="news-entry">
-            <span class="news-date">{{ month_year }}:</span>
-            {% if news_type != '' %}
-              <span class="news-type news-type-{{ news_type | downcase | replace: ' ', '-' }}">[{{ news_type }}]</span>
-            {% endif %}
+            <time class="news-date" datetime="{{ item.date | date: '%Y-%m-%d' }}">{{ item.date | date: '%b %-d, %Y' }}</time>
             <span class="news-text">
+              {% if news_type != '' %}
+                <span class="news-type news-type-{{ news_type | downcase | replace: ' ', '-' }}">[{{ news_type }}]</span>
+              {% endif %}
               {% if news_html %}
                 {{ news_html }}
               {% else %}

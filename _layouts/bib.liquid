@@ -46,7 +46,7 @@
   {% endif %}
 
   <!-- Entry bib key -->
-  <div id="{{ entry.key }}" class="{% if site.enable_publication_thumbnails %}col-sm-8{% else %}col-sm-10{% endif %}">
+  <div id="{{ entry.key }}" class="publication-entry {% if site.enable_publication_thumbnails %}col-sm-10{% else %}col-12{% endif %}">
     <!-- Title -->
     <div class="title">{{ entry.title }}</div>
     <!-- Author -->
@@ -178,15 +178,18 @@
     {% endif %}
     {% assign entrytype_text = entrytype | strip_html | strip %}
     {% capture periodical %}{{ entrytype }}{% if entrytype_text != "" and entryyear != "" %}, {% endif %}{{ entrymonth }}{{ entryyear }}{% endcapture %}
-    <div class="periodical">
-      {{ periodical | strip }}
-    </div>
-    <div class="periodical">
-      {{ entry.note | strip }}
-    </div>
+    {% if entry.note %}
+      <div class="periodical">{{ entry.note | strip }}</div>
+    {% endif %}
 
-    <!-- Links/Buttons -->
     <div class="links">
+      {% if entry.abbr and site.enable_publication_thumbnails == false %}
+        <abbr class="periodical" title="{{ entry.booktitle | default: entry.journal | escape }}">{{ entry.abbr }} {{ entry.year }}</abbr>
+      {% elsif entry.journal contains 'arXiv:' %}
+        <span class="periodical">{{ entry.journal }}</span>
+      {% else %}
+        <span class="periodical">{{ periodical | strip }}</span>
+      {% endif %}
       {% assign paper_link_url = '' %}
       {% if entry.html %}
         {% if entry.html contains '://' %}
@@ -203,7 +206,7 @@
       {% elsif entry.doi %}
         {% assign paper_link_url = entry.doi | prepend: 'https://doi.org/' %}
       {% elsif entry.arxiv %}
-        {% assign paper_link_url = entry.arxiv | prepend: 'http://arxiv.org/abs/' %}
+        {% assign paper_link_url = entry.arxiv | prepend: 'https://arxiv.org/abs/' %}
       {% endif %}
 
       {% if entry.award %}
@@ -211,27 +214,8 @@
           {%- if entry.award_name %}{{ entry.award_name }}{% else %}Awarded{% endif -%}
         </a>
       {% endif %}
-      {% if entry.abstract %}
-        {% capture abstract_popover_raw %}{{ entry.abstract | markdownify }}{% endcapture %}
-        {% assign abstract_popover = abstract_popover_raw | strip | replace: '<p>', '' | replace: '</p>', '' | replace: '"', '&quot;' | replace: "'", '&#39;' | replace: '\n', ' ' %}
-        <span class="abstract-group">
-          <a
-            class="abstract btn btn-sm z-depth-0"
-            role="button"
-            data-toggle="popover"
-            data-trigger="hover focus"
-            data-placement="left"
-            data-html="true"
-            data-content="{{ abstract_popover }}"
-          >
-            Abstract
-          </a>
-          {% if paper_link_url != '' %}
-            <a class="paper-link btn btn-sm z-depth-0" role="button" href="{{ paper_link_url }}">Paper</a>
-          {% endif %}
-        </span>
-      {% elsif paper_link_url != '' %}
-        <a class="paper-link btn btn-sm z-depth-0" role="button" href="{{ paper_link_url }}">Paper</a>
+      {% if paper_link_url != '' %}
+        <a class="paper-link" href="{{ paper_link_url }}">Paper</a>
       {% endif %}
       {% if entry.bibtex_show %}
         <a class="bibtex btn btn-sm z-depth-0" role="button">Bib</a>
@@ -252,7 +236,7 @@
         <a href="{{ entry.blog }}" class="btn btn-sm z-depth-0" role="button">Blog</a>
       {% endif %}
       {% if entry.code %}
-        <a href="{{ entry.code }}" class="btn btn-sm z-depth-0" role="button">Code</a>
+        <a href="{{ entry.code }}">Code</a>
       {% endif %}
       {% if entry.poster %}
         {% if entry.poster contains '://' %}
@@ -272,6 +256,19 @@
         <a href="{{ entry.website }}" class="btn btn-sm z-depth-0" role="button">Website</a>
       {% endif %}
     </div>
+
+    {% if entry.abstract %}
+      <details class="paper-abstract">
+        <summary>Abstract</summary>
+        <p>{{ entry.abstract }}</p>
+      </details>
+    {% endif %}
+
+    {% assign impact = site.data.publication_impact[entry.key] %}
+    {% if impact %}
+      <div class="paper-impact">{{ impact | markdownify }}</div>
+    {% endif %}
+
     {% if site.enable_publication_badges %}
       {% assign entry_has_altmetric_badge = false %}
       {% if entry.altmetric and entry.altmetric != 'false' %}
@@ -361,13 +358,6 @@
       <!-- Hidden Award block -->
       <div class="award hidden d-print-inline">
         <p>{{ entry.award | markdownify }}</p>
-      </div>
-    {% endif %}
-
-    {% if entry.abstract %}
-      <!-- Hidden abstract block -->
-      <div class="abstract hidden">
-        <p>{{ entry.abstract }}</p>
       </div>
     {% endif %}
 

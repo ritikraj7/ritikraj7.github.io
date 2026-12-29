@@ -3,7 +3,8 @@
 
 
 @inproceedings{nayan2025axon,
-  title={Axon: A novel systolic array architecture for improved run time and energy efficient GeMM and Conv operation with on-chip im2col},
+  abbr={DATE},
+  title={Axon: A Novel Systolic Array Architecture for Improved Run Time and Energy Efficient GeMM and Conv Operation with On-Chip im2col},
   author={Nayan, Md Mizanur Rahaman and Raj, Ritik and Shaik, Gouse Basha and Krishna, Tushar and Naeemi, Azad J},
   booktitle={2025 Design, Automation \& Test in Europe Conference (DATE)},
   pages={1--7},
@@ -15,7 +16,8 @@
 }
 
 @inproceedings{wan2025cogsys,
-  title={Cogsys: Efficient and scalable neurosymbolic cognition system via algorithm-hardware co-design},
+  abbr={HPCA},
+  title={CogSys: Efficient and Scalable Neurosymbolic Cognition System via Algorithm-Hardware Co-Design},
   author={Wan*, Zishen and Yang*, Hanchen and Raj*, Ritik and Liu, Che-Kai and Samajdar, Ananda and Raychowdhury, Arijit and Krishna, Tushar},
   booktitle={2025 IEEE International Symposium on High Performance Computer Architecture (HPCA)},
   pages={775--789},
@@ -27,21 +29,26 @@
 }
 
 @inproceedings{raj2025scale,
-  title={SCALE-Sim v3: A modular cycle-accurate systolic accelerator simulator for end-to-end system analysis},
+  abbr={ISPASS},
+  code={https://github.com/scalesim-project/SCALE-Sim},
+  title={SCALE-Sim v3: A Modular Cycle-Accurate Systolic Accelerator Simulator for End-to-End System Analysis},
   author={Raj, Ritik and Banerjee*, Sarbartha and Chandra*, Nikhil and Wan*, Zishen and Tong*, Jianming and Samajdhar, Ananda and Krishna, Tushar},
   booktitle={2025 IEEE International Symposium on Performance Analysis of Systems and Software (ISPASS)},
   pages={186--200},
   year={2025},
   pdf={https://ieeexplore.ieee.org/document/11096402},
   abstract={The rapid advancements in AI, scientific computing, and high-performance computing (HPC) have driven the need for versatile and efficient hardware accelerators. Existing tools like SCALE-Sim v2 provide valuable cycle-accurate simulations for systolic-array-based architectures but fall short in supporting key modern features such as sparsity, multi-core scalability, and comprehensive memory analysis. To address these limitations, we present SCALE-Sim v3, a modular, cycle-accurate simulator that extends the capabilities of its predecessor. SCALE-Sim v3 introduces five significant enhancements: multi-core simulation with spatio-temporal partitioning and hierarchical memory structures, support for sparse matrix multiplications (SpMM) with layer-wise and row-wise sparsity, integration with Ramulator for detailed DRAM analysis, precise data layout modeling to minimize memory stalls, and energy and power estimation via Accelergy. These improvements enable deeper end-to-end system analysis for modern AI accelerators, accommodating a wide variety of systems and workloads and providing detailed full-system insights into latency, bandwidth, and power efficiency. A 128x128 array is 6.53x faster than a 32x32 array for ViTbase, using only latency as a metric. However, SCALE-Sim v3 finds that 32x32 is 2.86x more energy-efficient due to better utilization and lower leakage energy. For EdP, 64x64 outperforms both 128x128 and 32x32 for ViT-base. SCALE-Sim v2 shows a 21 % reduction in compute cycles for six ResNet18 layers using weight-stationary (WS) dataflow compared to outputstationary (OS). However, when factoring in DRAM stalls, OS dataflow exhibits 30.1% lower execution cycles compared to WS, highlighting the critical role of detailed DRAM analysis.},
-  sort_position={14},
+  sort_position={10},
   organization={IEEE}
 }
 
-@article{yang2025nsflow,
+@inproceedings{yang2025nsflow,
+  abbr={DAC},
+  doi={10.1109/DAC63849.2025.11133088},
+  pages={1--7},
   title={NSFlow: An End-to-End FPGA Framework with Scalable Dataflow Architecture for Neuro-Symbolic AI},
   author={Yang*, Hanchen and Wan*, Zishen and Raj, Ritik and Park, Joongun and Li, Ziwei and Samajdar, Ananda and Raychowdhury, Arijit and Krishna, Tushar},
-  journal={arXiv preprint arXiv:2504.19323},
+  booktitle={62nd ACM/IEEE Design Automation Conference (DAC)},
   pdf={https://arxiv.org/abs/2504.19323},
   abstract={Neuro-Symbolic AI (NSAI) is an emerging paradigm that integrates neural networks with symbolic reasoning to enhance the transparency, reasoning capabilities, and data efficiency of AI systems. Recent NSAI systems have gained traction due to their exceptional performance in reasoning tasks and human-AI collaborative scenarios. Despite these algorithmic advancements, executing NSAI tasks on existing hardware (e.g., CPUs, GPUs, TPUs) remains challenging, due to their heterogeneous computing kernels, high memory intensity, and unique memory access patterns. Moreover, current NSAI algorithms exhibit significant variation in operation types and scales, making them incompatible with existing ML accelerators. These challenges highlight the need for a versatile and flexible acceleration framework tailored to NSAI workloads. In this paper, we propose NSFlow, an FPGA-based acceleration framework designed to achieve high efficiency, scalability, and versatility across NSAI systems. NSFlow features a design architecture generator that identifies workload data dependencies and creates optimized dataflow architectures, as well as a reconfigurable array with flexible compute units, re-organizable memory, and mixed-precision capabilities. Evaluating across NSAI workloads, NSFlow achieves 31x speedup over Jetson TX2, more than 2x over GPU, 8x speedup over TPU-like systolic array, and more than 3x over Xilinx DPU. NSFlow also demonstrates enhanced scalability, with only 4x runtime increase when symbolic workloads scale by 150x. To the best of our knowledge, NSFlow is the first framework to enable real-time generalizable NSAI algorithms acceleration, demonstrating a promising solution for next-generation cognitive systems.},
   year={2025},
@@ -51,7 +58,7 @@
 @article{raj2025mcmcomm,
   title={MCMComm: Hardware-Software Co-Optimization for End-to-End Communication in Multi-Chip-Modules},
   author={Raj*, Ritik and Lin*, Shengjie and Won, William and Krishna, Tushar},
-  journal={arXiv preprint arXiv:2505.00041},
+  journal={arXiv:2505.00041},
   pdf={https://arxiv.org/abs/2505.00041},
   abstract={Increasing AI computing demands and slowing transistor scaling have led to the advent of Multi-Chip-Module (MCMs) based accelerators. MCMs enable cost-effective scalability, higher yield, and modular reuse by partitioning large chips into smaller chiplets. However, MCMs come at an increased communication cost, which requires critical analysis and optimization. This paper makes three main contributions: (i) an end-to-end, off-chip congestion-aware and packaging-adaptive analytical framework for detailed analysis, (ii) hardware software co-optimization incorporating diagonal links, on-chip redistribution, and non-uniform workload partitioning to optimize the framework, and (iii) using metaheuristics (genetic algorithms, GA) and mixed integer quadratic programming (MIQP) to solve the optimized framework. Experimental results demonstrate significant performance improvements for CNNs and Vision Transformers, showcasing up to 1.58x and 2.7x EdP (Energy delay Product) improvement using GA and MIQP, respectively.},
   year={2025},
@@ -60,61 +67,71 @@
 
 
 @article{raj2026trace,
-  title={TRACE-ROUTER: Task-Consistent and Adaptive Online Routing for Agentic AI},
-  author={Raj, Ritik and Kundu, Souvik and Banerjee, Sarbartha and Joshi, Dheemanth and Vohra, Ishita and Krishna, Tushar},
-  journal={arXiv preprint arXiv:2607.22465},
-  pdf={https://arxiv.org/abs/2607.22465},
-  abstract={Routing to select large language models (LLMs) with different cost-quality trade-offs has become a fundamental deployment feature of enterprise AI. Existing routers, primarily make independent routing decisions for each LLM call. However, agentic applications execute as long-horizon workflows whose quality is determined only by a delayed, task-level outcome. This mismatch prevents per-call routers from correctly attributing feedback to individual routing decisions. Towards mitigating this, we present TRACE-Router, a task-level routing framework that aligns routing with the unit of supervision. TRACE-Router assigns each task to a model once at admission using a contextual bandit, pins all subsequent LLM calls to the selected backend, and updates its policy using the task's terminal reward, jointly accounting for accuracy and latency. By leveraging delayed task feedback, TRACE-Router learns routing policies that adapt to the workload while avoiding explicit task-complexity estimation. Across three agentic benchmarks, TRACE-Router consistently improves the accuracy-latency trade-off, achieving non-dominated Pareto frontier points. On tau2-Bench, it outperforms latency-matched interpolation between individual models by 7-8 accuracy points, while on Terminal-Bench it achieves 7.1 higher accuracy points than the strongest single model baseline with 36% lower latency.},
+  code={https://github.com/ORACLE-org/ORACLE},
+  title={ORACLE: A Concurrency-Aware Routing and Scheduling Mechanism for Agentic AI},
+  author={Raj, Ritik and Kundu, Souvik and Joshi, Dheemanth and Krishna, Tushar},
+  journal={arXiv:2607.22465v5},
+  pdf={https://arxiv.org/abs/2607.22465v5},
+  abstract={Modern enterprise agent deployments consist of a heterogeneous pool of large language models (LLMs) having diverse capabilities and cost. Existing model routing strategies optimize the quality-cost trade-off, while providing request-level static decisions. More recent solutions address agentic routing as a program-level selection with a serial verifier based router feedback loop. However, their policy learning suitable for homogeneous workloads may not generalize to heterogeneous batches of agentic tasks (example: coding, general conversational). Additionally, due to the verifier placement in the critical path of the loop, serving quality may be affected during multiple concurrent requests routing. To mitigate these issues, we present ORACLE. It is a concurrency-aware online routing mechanism that aligns policy learning with task-type. ORACLE acts as a training-free drop-in 'feedback loop' on top of any model-selection and verification policy to first classify the task type and then dynamically update the selection policy specific to each task type as per the verification feedback. Further, we develop a delayed feedback strategy for concurrent requests that largely removes verifier latency from the dispatch critical path. We then present a post-routing dispatch scheduler, namely DISC. DISC reserves each task's peak KV footprint at admission and dispatches to an alternate backend when the reward gain from reduced wait exceeds the reward loss from lower accuracy. Extensive evaluation on SWE-bench, BIRD, and Terminal-Bench 2.0 agentic tasks shows that ORACLE improves the accuracy-cost frontier by up to 7 percentage points, while ORACLE with DISC improves program throughput by up to 1.8x over state-of-the-art scheduling baselines. To facilitate reproducibility and support future development, we open-source the code-base of ORACLE at https://github.com/ORACLE-org/ORACLE.},
   year={2026},
   sort_position={10}
 }
 
 @inproceedings{wan2026compositional,
-  title={Compositional ai beyond llms: System implications of neuro-symbolic-probabilistic architectures},
+  abbr={ASPLOS},
+  title={Compositional AI Beyond LLMs: System Implications of Neuro-Symbolic-Probabilistic Architectures},
   author={Wan, Zishen and Yang, Hanchen and Qian, Jiayi and Raj, Ritik and Park, Joongun and Wang, Chenyu and Raychowdhury, Arijit and Krishna, Tushar},
   booktitle={Proceedings of the 31st ACM International Conference on Architectural Support for Programming Languages and Operating Systems, Volume 1},
   pdf={https://dl.acm.org/doi/abs/10.1145/3760250.3762235},
   abstract={Large Language Models (LLMs) have driven remarkable progress in artificial intelligence (AI), but their rapid growth faces challenges of unsustainable computation, limited robustness, and poor explainability. Compositional AI, which integrates LLMs with symbolic reasoning and probabilistic inference, has emerged as a promising paradigm to enable interpretability, robustness, trustworthiness, and data-efficient learning. Recent neuro-symbolic-probabilistic systems demonstrate strong potential in agentic applications, advancing reasoning and cognitive capabilities toward human-like intelligence. In this paper, we aim to understand the system implications of neuro-symbolic-probabilistic architectures. We first develop a taxonomy and analyze the scaling efficiency of neuro-symbolic-probabilistic models. We then perform a detailed characterization across CPUs and GPUs, evaluating their runtime, memory, compute operators, dataflow, scalability, communication, and system behaviors. Our studies reveal that compositional models suffer from inefficiencies on off-the-shelf hardware, constrained by heterogeneous compute kernels, irregular memory access, complex flow control, data dependencies, and high data movement. Guided by these insights, we present several software- and system-level optimizations to demonstrate the potential for improving the performance, efficiency, and scalability of neuro-symbolic-probabilistic computing. To our knowledge, this is among the first works to holistically assess compositional neuro-symbolic AI from system and architectural perspectives.},
   pages={67--84},
   year={2026},
-  sort_position={13}
+  sort_position={14}
 
 }
 
 @article{dang2026scale,
+  abbr={IEEE CAL},
+  volume={25},
+  number={2},
+  pages={367--370},
+  doi={10.1109/LCA.2026.3724136},
   title={SCALE-Sim TPU: Validating and Extending SCALE-Sim for TPUs},
   author={Dang, Jingtian and Raj, Ritik and Man, Changhai and Tong, Jianming and Krishna, Tushar},
-  journal={arXiv preprint arXiv:2603.22535},
+  journal={IEEE Computer Architecture Letters},
   pdf={https://arxiv.org/abs/2603.22535},
+  code={https://github.com/scalesim-project/SCALE-Sim#using-tpu-latency-models-and-stablehlo-input},
   abstract={Cycle-accurate simulators are widely used to study systolic accelerators, yet their accuracy and usability are often limited by weak validation against real hardware and poor integration with modern ML compiler stacks. This paper presents SCALE-Sim TPU, a validated and extended version of SCALE-Sim v3 for TPU-style accelerators. Specifically, we make three contributions: (1) We validate SCALE-Sim's systolic GEMM model against measurements on Google TPU v4 and show that simulated cycle counts exhibit a strong linear correlation with hardware latency, enabling a simple cycle-to-latency mapping. (2) We introduce lightweight learned latency models for non-systolic elementwise operations, achieving median relative errors below 3 percent using only tensor size and shape, substantially improving end-to-end latency estimation. (3) We integrate a StableHLO-based frontend that allows workloads from modern ML frameworks such as JAX and PyTorch to be simulated directly via a unified compiler IR. Together, these contributions improve the fidelity, coverage, and practicality of cycle-accurate simulation for whole-model performance analysis on TPUs.},
   year={2026},
-  sort_position={11}
+  sort_position={13}
 }
 
 
 
 @article{raj2025towards,
-  title={Towards Understanding, Analyzing, and Optimizing Agentic AI Execution: A CPU-Centric Perspective},
+  code={https://github.com/ritikraj7/cpu-centric-agentic-ai},
+  title={Towards Understanding and Analyzing Agentic AI Execution: A CPU-Centric Perspective},
   author={Raj, Ritik and Kundu, Souvik and Vohra, Ishita and Wang, Hong and Krishna, Tushar},
-  journal={arXiv preprint arXiv:2511.00739},
-  pdf={https://arxiv.org/abs/2511.00739},
-  abstract={Agentic AI serving converts monolithic LLM-based inference to autonomous problem-solvers that can plan, call tools, perform reasoning, and adapt on the fly. Due to diverse task execution need, such serving heavily rely on heterogeneous CPU-GPU systems with majority of the external tools responsible for agentic capability, either run on or are orchestrated by the CPU.
-Towards having a deeper understanding of its role, this paper aims to characterize and analyze the system bottlenecks introduced by agentic AI workloads from a largely overlooked CPU-centric perspective. We first present a compile-time characterization of agentic AI execution and choose representative workloads to capture the algorithmic diversity. We then perform runtime characterization of the representative workloads analyzing the end-to-end latency and throughput on two different hardware systems to isolate respective architectural bottlenecks. Based on the insights on the bottlenecks, we finally present two scheduling optimizations, namely, 1. CPU-Aware Overlapped Micro-Batching (COMB) and 2. Mixed Agentic Scheduling (MAS) on homogeneous and heterogeneous agentic workloads, respectively. In specific, these methods optimize for improved CPU-GPU concurrent utilization while reducing skewed resource allocation for heterogeneous execution. Experimental evaluations on the two hardware systems demonstrate the efficacy of COMB in yielding up to 1.7x lower P50 latency in standalone homogeneous workload execution and up to 3.9x/1.8x lower service/total latency under homogeneous open-loop load. Additionally, for heterogeneous open-loop load, MAS can reduce the total latency for minority request-type by up to 2.37x/2.49x at P50/P90 percentile.},
+  journal={arXiv:2511.00739v4},
+  pdf={https://arxiv.org/abs/2511.00739v4},
+  abstract={Agentic AI systems extend the capabilities of large language models (LLMs) by interleaving reasoning with external tool calls. While GPUs perform most of the computation during LLM inference, CPUs execute local tools and support inference serving. As concurrency increases, these activities can compete for the same CPU cores, leaving the GPU waiting for tool results or for the host to dispatch model calls. Because the GPU continues to draw power while waiting, CPU contention can both limit throughput and increase GPU energy per task. We present a CPU-centric characterization of agentic AI serving. We first classify agentic workflows by their degree of parallelism, use of feedback, and orchestration. Guided by this classification, we profile five representative workloads on two CPU-GPU systems with Intel x86 (Sys 1) and NVIDIA Grace Arm (Sys 2) hosts. We measure end-to-end latency and separately profile the CPU time and microarchitectural behavior of tools and inference serving. We then vary CPU allocation and concurrency to study their impact on throughput and energy per task. Our experiments link CPU bottlenecks and contention to provisioning and energy efficiency. Bottleneck: with one task in flight, CPU-based tools can account for over half of end-to-end latency, while vLLM serving consumes 27-64% of host CPU time. Contention: Reserving two of eight cores for vLLM shifts contention to tools, lowering throughput by 7% for the Theorem-Proving Agent and 26% for the Web-Augmented Agent. Provisioning: across all five workloads with 64 tasks in flight on Sys 2, 8 to 32 cores per GPU suffice to sustain at least 95% of the 72-core throughput. Efficiency: For each of the five workloads, the concurrency that minimizes vLLM serving CPU time per task also minimizes execution-induced (active) energy per task on both the CPU socket and GPU.},
   year={2026},
-  sort_position={12}
+  sort_position={11}
 }
 
 @article{raj2025onedse,
-  title={OneDSE: A Unified Microprocessor Metric Prediction and Design Space Exploration Framework},
-  author={Raj, Ritik and Ramachandran, Akshat and Nye, Jeff and Nemawarkar, Shashank and Krishna, Tushar},
-  journal={arXiv preprint arXiv:2505.03771},
-  pdf={https://arxiv.org/abs/2505.03771},
-  abstract={With the slowing of Moores Law and increasing impact of power constraints, processor designs rely on architectural innovation to achieve differentiating performance. However, the innovation complexity has simultaneously increased the design space of modern high performance processors. Specifically, we identify two key challenges in prior Design Space Exploration (DSE) approaches for modern CPU design - (a) cost model (prediction method) is either slow or microarchitecture-specific or workload-specific and single model is inefficient to learn the whole design space (b) optimization (exploration method) is slow and inaccurate in the large CPU parameter space. This work presents a novel solution called OneDSE to address these emerging challenges in modern CPU design. OneDSE is a unified cost model (metric predictor) and optimizer (CPU parameter explorer) with three key techniques - 1. Transformer-based workload-Aware CPU Estimation (TrACE) framework to predict metrics in the parameter space (TrACE-p) and parameters in the in the metric space (TrACE-m). TrACE-p outperforms State of The Art (SOTA) IPC prediction methods by 5.71x and 28x for single and multiple workloads respectively while being two orders of magnitude faster. 2. We also propose a novel Metric spAce Search opTimizer (MAST) that leverages TrACE-m and outperforms SoTA metaheuristics by 1.19x while being an order of magnitude faster. 3. We propose Subsystem-based Multi-Agent Reinforcement-learning based fine-Tuning (SMART)-TrACE that achieves a 10.6% reduction in prediction error compared to TrACE, enabling more accurate and efficient exploration of the CPU design space.},
-  sort_position={16},
-  year={2025}
+  title={MIND: Metric-Conditioned Inverse Design for Sample-Efficient Architecture Design Space Exploration on Unseen Workloads},
+  author={Raj, Ritik and Ramachandran, Akshat and Samuel, Danny and Nye, Jeff and Nemawarkar, Shashank and Krishna, Tushar},
+  journal={arXiv:2505.03771v4},
+  pdf={https://arxiv.org/abs/2505.03771v4},
+  abstract={Growing architectural complexity and workload heterogeneity make CPU design space exploration (DSE) increasingly challenging. Metric predictors reduce evaluation time, but even small prediction errors can misrank promising candidates. ArchGym's architecture-agnostic genetic algorithm (GA) is sensitive to its starting configurations, while ArchExplorer's architecture-aware search cannot optimize categorical choices such as prefetchers and cache replacement policies. We propose Metric-conditioned INverse Design (MIND), which reverses conventional design-to-metric prediction. MIND predicts configurations from target performance, power, and area (PPA) and workload instruction traces, allowing a model trained on source workloads to generate designs for unseen workloads without retraining. Instruction traces increase mutual-information estimates for configuration parameters by 0.21 bits overall, beyond the 1.26 bits provided by PPA alone. MIND searches a smaller three-dimensional PPA space, where constraints directly bound metric requests. Inverse prediction supplies resource settings and categorical component choices, while simulation determines feasibility and ranks candidates using achieved PPA. We evaluate MIND on five TailBench workloads using gem5. In multi-workload DSE, MIND generates its training data, trains its model, and achieves 8% higher hypervolume in roughly the total time required by ArchGym's 640-evaluation GA search, using only 64 configuration evaluations during search. Reusing the data and model makes subsequent explorations 12x faster. Under a power cap, its median violation rate across workloads is 2%, compared with 39% for the GA. MIND initialization further improves GA hypervolume by 16-30% within the same total budget of 64 evaluations. Extensions to DRAM memory controllers and the FEATHER reconfigurable AI accelerator demonstrate applicability beyond CPU DSE.},
+  sort_position={12},
+  year={2026}
 }
 
 @inproceedings{wan2025efficient,
+  abbr={NeuS},
+  pages={490--504},
   title={Efficient Processing of Neuro-Symbolic AI: A Tutorial and Cross-Layer Co-Design Case Study},
   author={Wan, Zishen and Liu, Che-Kai and Yang, Hanchen and Raj, Ritik and Raychowdhury, Arijit and Krishna, Tushar},
   year={2025},

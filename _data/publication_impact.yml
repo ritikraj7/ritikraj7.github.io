@@ -1,0 +1,25 @@
+# Keys match _bibliography/papers.bib. Markdown links lead to the supporting sources.
+raj2025towards: >-
+  Ranked [**#5 in Multiagent Systems on alphaXiv**](https://www.alphaxiv.org/abs/2511.00739) in November 2025.
+  Featured in [Intel](https://medium.com/intel-tech/benchmarking-the-agentic-stack-introducing-agentsysperf-1ba21f44cac4) and
+  [Red Hat](https://www.redhat.com/en/blog/cpu-back-rethinking-cpu-gpu-split-llm-inference) blogs and used in
+  [Intel’s Xeon workload comparison](https://swcatalog.intel.com/xeon#agentic-ai:~:text=Georgia%20Institute%20of%20Technology%20and%20Intel).
+  Used in graduate computer architecture coursework at
+  [Simon Fraser University](https://www.cs.sfu.ca/~ashriram/Courses/CS7ARCH/projects.html#:~:text=Agents%2C%20LLMs%2C%20and%20CPU%20Bottlenecks)
+  and [Virginia Tech](https://people.cs.vt.edu/huaicheng/agos-fa26/schedule/).
+
+# Rank checked against all ISPASS 2025 records on December 29, 2026.
+# https://api.openalex.org/works?filter=primary_location.source.id:S7407087757,publication_year:2025&sort=cited_by_count:desc&per_page=100&select=id,doi,display_name,cited_by_count
+raj2025scale: >-
+  [**Most-cited paper at ISPASS 2025**](https://scholar4ai.com/proceedings/ispass/2025).
+  Researchers from [Google](https://arxiv.org/html/2608.03867v2#S5.SS3.p3),
+  [IBM Research](https://arxiv.org/html/2512.18152v1#S5.SS1), and
+  [Harvard](https://github.com/Harvard-NanoDesign/ICCAD2026-FLASH-DRAM#readme)
+  used SCALE-Sim v3 in studies of energy efficiency, memory reliability, and carbon emissions during AI inference.
+
+wan2026compositional: >-
+  Received a [2025 DARPA/SRC JUMP 2.0 Best Paper Award](https://effi-nesy.github.io/#:~:text=Compositional%20AI%20Beyond%20LLMs%3A%20System%20Implications%20of%20Neuro-Symbolic-Probabilistic%20Architectures).
+
+wan2025cogsys: >-
+  Received a [2024 DARPA/SRC JUMP 2.0 Best Paper Award](https://effi-nesy.github.io/#:~:text=CogSys%3A%20Efficient%20and%20Scalable%20Neurosymbolic%20Cognition%20System%20via%20Algorithm-Hardware%20Co-Design)
+  and the [Best Collaborative Poster Award](https://ece.gatech.edu/news/2024/03/cocosys-holds-second-annual-review) at the 2024 CoCoSys Annual Review.

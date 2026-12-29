@@ -45,7 +45,7 @@
           {% if site.single_page_mode %}
             {% for section in site.single_page_sections %}
               <li class="nav-item">
-                <a class="nav-link" href="#{{ section.id }}">{{- section.title -}}</a>
+                <a class="nav-link" href="{% unless page.permalink == '/' %}{{ '/' | relative_url }}{% endunless %}#{{ section.id }}">{{- section.title -}}</a>
               </li>
             {% endfor %}
           {% else %}

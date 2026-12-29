@@ -25,9 +25,10 @@ layout: default
           {% else %}
             {% assign profile_image_class = 'img-fluid z-depth-1 rounded about-profile-img w-100' %}
           {% endif %}
+          {% capture profile_name %}{{ site.first_name }} {{ site.last_name }}{% endcapture %}
           {% capture sizes %}(min-width: {{ site.max_width }}) {{ site.max_width | minus: 30 | times: 0.28 }}px, (min-width: 576px) 28vw, 65vw{% endcapture %}
           {%
-            include figure.liquid loading="eager" path=profile_image_path class=profile_image_class sizes=sizes alt=page.profile.image
+            include figure.liquid loading="eager" path=profile_image_path class=profile_image_class sizes=sizes alt=profile_name
             cache_bust=true
           %}
         {% endif %}
@@ -52,7 +53,10 @@ layout: default
 
     {% if page.show_publications %}
       <section id="publications" class="page-section publications-section mt-5">
-        <h2>Publications (since 2025) <small class="text-muted">* Equal contribution</small></h2>
+        <div class="publications-heading">
+          <h2>Publications since 2025</h2>
+          <small>* Equal contribution</small>
+        </div>
         {% if page.publications_intro %}
           <div class="publications-intro">{{ page.publications_intro | markdownify }}</div>
         {% endif %}
@@ -66,13 +70,12 @@ layout: default
       </section>
     {% endif %}
 
-    {% assign has_activities = page.activities and page.activities.size > 0 %}
-    {% if has_activities or page.activities_intro %}
+    {% if page.activities.size > 0 or page.activities_intro %}
       <section id="activities" class="page-section">
         {% if page.activities_intro %}
           <div class="activities-intro">{{ page.activities_intro | markdownify }}</div>
         {% endif %}
-        {% if has_activities %}
+        {% if page.activities.size > 0 %}
           <div class="activities">
             {% for group in page.activities %}
               <div class="activity-group">
