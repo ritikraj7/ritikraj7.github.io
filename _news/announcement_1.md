@@ -28,7 +28,7 @@ entries:
   - date: 2026-08-17
     type: Poster
     content: >-
-      Our poster titled "MAKCI: A Multi-Abstraction AI Kernel Cost Instrumentor for Performance Modeling in AI Compiler" was accepted at [PyTorch Conference 2026](https://events.linuxfoundation.org/pytorch-conference-north-america/).
+      Our poster titled "MAKCI: A Multi-Abstraction AI Kernel Cost Instrumentor for Performance Modeling in AI Compilers" was accepted at [PyTorch Conference 2026](https://events.linuxfoundation.org/pytorch-conference-north-america/).
   - date: 2026-07-27
     type: Paper
     content: >-

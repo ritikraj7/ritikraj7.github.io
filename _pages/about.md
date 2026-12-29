@@ -9,7 +9,7 @@ profile:
   image: prof_pic.jpg
   image_circular: false # crops the image to make it circular
   more_info: >
-    email: ritik.raj@gatech.edu
+    email: <a href="mailto:ritik.raj@gatech.edu">ritik.raj@gatech.edu</a>
 
 show_publications: true
 social: true # includes social icons at the bottom of the page
@@ -30,12 +30,13 @@ activities:
   - title: Honors and Awards
     items:
       - 'Received the <a href="https://ece.gatech.edu/news/2026/02/raj-receives-ibm-phd-fellowship"><strong>IBM PhD Fellowship</strong></a> for the year 2026'
-      - "Best collaborative poster award at the COCOSYS Annual Review, 2024, for our work on neurosymbolic AI"
-      - "Best paper award at COCOSYS, 2024, for the CogSys paper"
+      - '2025 DARPA/SRC JUMP 2.0 Best Paper Award (CoCoSys) for <a href="#wan2026compositional">Compositional AI Beyond LLMs</a>'
+      - '2024 DARPA/SRC JUMP 2.0 Best Paper Award (CoCoSys) for <a href="#wan2025cogsys">CogSys</a>'
+      - 'Best Collaborative Poster Award at the 2024 CoCoSys Annual Review for <a href="#wan2025cogsys">CogSys</a>'
       - "Among the top 2% of applicants selected for the Summer@EPFL programme to pursue research at EPFL"
       - "Selected for the DAAD-WISE scholarship, 2022, to pursue research at a German university"
       - "Selected for the Mitacs GRI (Globalink Research Internship) to pursue research at a Canadian university"
-      - "Ranked in the top 0.3 percent in JEE-Advanced 2017 among 1.2 million students"
+      - "My JEE (Advanced) 2019 rank placed me in the top 0.3% of the 1.2 million JEE applicants"
       - "Selected for the KVPY (Kishore Vaigyanik Protsahan Yojana) scholarship, 2018, sponsored by the Government of India"
   - title: Activities
     items:
